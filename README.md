@@ -1,4 +1,4 @@
-# 🎓 EMC - Full Stack Learning Platform
+#  course registering page
 
 A simple educational website promoting full-stack web development learning, with a course registration form.
 
@@ -11,7 +11,7 @@ The site includes:
 - A course registration form (name, age, email, gender, course selection, resume upload)
 - Social/navigation links (Instagram, YouTube, Home)
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 emc/
@@ -22,7 +22,7 @@ emc/
 └── README.md
 ```
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 No installation required — this is a plain HTML project.
@@ -40,7 +40,7 @@ No installation required — this is a plain HTML project.
    - Double-click the file, or
    - Right-click → Open with → your preferred browser
 
-## 🌐 Live Demo
+##  Live Demo
 
 If GitHub Pages is enabled for this repository, view it live at:
 ```
@@ -50,7 +50,7 @@ https://your-username.github.io/emc/index.html
 ## 🛠️ Built With
 - HTML5
 
-## 📌 Features
+##  Features
 - Embedded YouTube video for learning content
 - Full stack technology comparison table (Frontend, Backend, Database)
 - Registration form with multiple input types (text, number, radio, select, file upload)
